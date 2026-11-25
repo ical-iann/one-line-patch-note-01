@@ -19,7 +19,8 @@ import os
 LINE = "Fixed a bug where humans woke up tired. Sleep now works as intended; side effect: Mondays may feel optional."
 
 # Competition gate (RULES.txt): entry.txt must be UTF-8 text of 1 to 160
-# characters, a single line, and not only whitespace.
+# characters, a single line, and not only whitespace. Note the bound is
+# exclusive in the check below (len < MAX_CHARS), so 160 itself fails.
 MAX_CHARS = 160
 
 
